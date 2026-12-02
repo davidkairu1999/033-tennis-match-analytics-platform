@@ -21,7 +21,7 @@ Open `http://127.0.0.1:8033`. The default interval is October 1 inclusive to Dec
 5. Add a fictional match through the form, reload, edit its winner or surface, then test cancellation and confirmation of deletion. Restarting with the same database preserves committed changes.
 6. Keep all data fictional. No score prediction, betting, scraping or real player connection occurs.
 
-The eight-test browser suite passed against the production frontend and actual local API/database. It exercised these workflows, persistence through reload, chart/table/API agreement, network recovery and three responsive widths. The separate installed-wheel check also verified persistence after a process restart. See [verification](verification.md) for measured scope. Source publication and matching CI verification are pending.
+The eight-test browser suite passed against the production frontend and actual local API/database. It exercised these workflows, persistence through reload, chart/table/API agreement, network recovery and three responsive widths. The separate installed-wheel check also verified persistence after a process restart. See [verification](verification.md) for measured scope. The application is **Implemented**, with source publication and matching CI verified in the [release checkpoint](release.md). At that application-release checkpoint, portfolio/index integration was pending and tracked separately in the consolidated batch report; personal learning remains pending.
 
 ## Screenshots
 

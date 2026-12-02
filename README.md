@@ -2,7 +2,7 @@
 
 Project 033 of Project 100, Level 4 — Full-Stack Engineering. A React/TypeScript and FastAPI application for fictional singles matches, player profiles, surface statistics and head-to-head comparisons backed by SQLite.
 
-Local verification passed: 83 backend tests, 22 frontend tests and eight real full-stack browser tests. Source publication and matching CI verification are pending. Personal documentation review, walkthrough and independent practice remain pending.
+**Implemented — local verification and source release PASS.** The published application passed 83 backend tests, 22 frontend tests and eight real full-stack browser tests, with a matching successful CI run. See the [verified release checkpoint](docs/release.md). Personal documentation review, walkthrough and independent practice remain pending; the project is not Completed.
 
 ## Install and run
 

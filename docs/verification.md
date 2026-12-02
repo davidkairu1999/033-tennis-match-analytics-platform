@@ -1,6 +1,6 @@
 # Verification record
 
-Date: **2026-12-02**. All local verification passed. Source publication and matching CI verification are pending. All fixtures are fictional, and tests use isolated local databases.
+Date: **2026-12-02**. **Implemented — local verification and source release PASS.** The published application commit has a matching successful CI run. All fixtures are fictional, and tests use isolated local databases.
 
 | Check | Actual result |
 | --- | --- |
@@ -50,8 +50,13 @@ Coverage reports executed code, not correctness. Dependency audits concern known
 
 | Release evidence | State |
 | --- | --- |
-| Public repository and ownership | Pending |
-| Verified application commit and matching CI | Pending |
-| Portfolio/index integration | Pending; tracked separately in the consolidated batch report |
+| Public repository and ownership | [davidkairu1999/033-tennis-match-analytics-platform](https://github.com/davidkairu1999/033-tennis-match-analytics-platform), verified public owner and `main` |
+| Verified application commit | [`78a382f29180c15f71240ea67686883af2e811ec`](https://github.com/davidkairu1999/033-tennis-match-analytics-platform/commit/78a382f29180c15f71240ea67686883af2e811ec); all 52 remote file blobs matched local source/screenshots, with a clean synchronized tree |
+| Matching successful CI | [Full-stack verification — run 46950916792](https://github.com/davidkairu1999/033-tennis-match-analytics-platform/actions/runs/46950916792) |
+| Portfolio/index integration | At this application-release checkpoint: pending; tracked separately in the consolidated batch report |
+
+The matching CI logs confirm 83 pytest tests, 22 Vitest tests and eight Playwright tests (11.3 seconds in CI), both clean dependency audits, package builds and installed-wheel verification. The browser duration of 10.8 seconds above is the separate local run. See [release evidence](release.md) for the distinction between the verified application revision and this subsequent documentation checkpoint.
+
+CI used Python 3.12.16; local checks used 3.12.14. The pinned HTTPX TestClient stack emits a Starlette deprecation warning recommending httpx2; tests pass, and migration remains a maintenance limitation rather than a completed change.
 
 Personal review, walkthrough and the independent Elo exercise remain pending.
